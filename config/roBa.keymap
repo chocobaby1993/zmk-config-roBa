@@ -48,13 +48,17 @@
             #binding-cells = <0>;
             bindings = <&kp INT_MUHENKAN &kp LS(Q) &kp LS(Z) &kp U &kp G &kp X &kp NUMBER_2 &kp J &kp I &kp R &kp LS(R)>;
             label = "MACRO0";
+            wait-ms = <0>;
+            tap-ms = <0>;
         };
 
         macro1: macro1 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp N1 &kp N1 &kp N4 &kp N1 &kp N0 &kp N9 &kp N2>;
+            bindings = <&kp INT5 &kp N1 &kp N1 &kp N4 &kp N1 &kp N0 &kp N9 &kp N2>;
             label = "MACRO1";
+            wait-ms = <0>;
+            tap-ms = <0>;
         };
 
         macro2: macro2 {
@@ -69,6 +73,8 @@
             #binding-cells = <0>;
             bindings = <&kp INT_MUHENKAN &kp LEFT_ALT &kp H &kp F &kp F &kp M &kp E &kp I &kp R &kp Y &kp O &kp SPACE &kp U &kp I &kp ENTER>;
             label = "MACRO3";
+            wait-ms = <0>;
+            tap-ms = <0>;
         };
 
         macro4: macro4 {
@@ -76,6 +82,13 @@
             #binding-cells = <0>;
             bindings = <&kp LEFT_ALT &kp F &kp I &kp U &kp N1>;
             label = "MACRO4";
+        };
+
+        macro5: macro5 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LEFT_ALT &kp H &kp F &kp S>;
+            label = "MACRO5";
         };
     };
 
